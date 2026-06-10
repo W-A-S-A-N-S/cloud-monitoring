@@ -1,0 +1,25 @@
+# config.yaml.example
+
+openstack:
+  auth_url: "http://<your-controller>:5000/v3"
+  project_name: "admin"
+
+  # 방법 1: ID/PW 인증
+  username: "admin"
+  password: "<your-password>"
+  user_domain_name: "Default"
+  project_domain_name: "Default"
+
+  # 방법 2: Application Credential (권장)
+  # application_credential_id: "<app-cred-id>"
+  # application_credential_secret: "<app-cred-secret>"
+
+slack:
+  webhook_url: ""  # 선택. 비워두면 콘솔+파일만
+
+log:
+  path: "logs/health.log"
+
+thresholds:
+  ceph_storage_warning_pct: 50
+  ceph_storage_error_pct: 70
